@@ -1,0 +1,3 @@
+stm32f7xx_hal_driver v1.3.4  https://github.com/STMicroelectronics/stm32f7xx_hal_driver
+cmsis_device_f7      v1.2.11 https://github.com/STMicroelectronics/cmsis_device_f7
+cmsis_core           v5.9.0_20250520 https://github.com/STMicroelectronics/cmsis_core

@@ -1,0 +1,5 @@
+# pyOCD reads this automatically when run from the project root.
+# `stm32f767zi` is a pyOCD built-in target: no CMSIS device pack is required.
+target_override: stm32f767zi
+# Uncomment if the MCU is hard to attach to:
+# connect_mode: under-reset

@@ -1,0 +1,16 @@
+no-OS  https://github.com/analogdevicesinc/no-OS.git
+commit ad9d5b3e40c243f95ffee25f68d94052a331e08c
+files  12 files, in no-OS's own layout, + LICENSE_BSD:
+  drivers/net/oa_tc6/oa_tc6.c
+  drivers/net/oa_tc6/oa_tc6.h
+  drivers/api/no_os_spi.c
+  util/no_os_util.c
+  util/no_os_alloc.c
+  util/no_os_mutex.c
+  include/no_os_spi.h
+  include/no_os_util.h
+  include/no_os_mutex.h
+  include/no_os_alloc.h
+  include/no_os_delay.h
+  include/no_os_error.h
+fetched by scripts/fetch_noos.sh; do not edit these files, re-run the script instead.

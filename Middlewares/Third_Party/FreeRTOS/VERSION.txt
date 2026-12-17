@@ -1,0 +1,38 @@
+FreeRTOS-Kernel  https://github.com/FreeRTOS/FreeRTOS-Kernel.git
+tag    V11.1.0
+commit dbf70559b27d39c1fdb68dfb9a32140b6a6777a0
+Port: GCC/ARM_CM7/r0p1 (safe on all Cortex-M7 revisions; STM32F767). Heap: heap_4.
+files  32 files, in the kernel's own layout, + LICENSE.md:
+  event_groups.c
+  include/CMakeLists.txt
+  include/FreeRTOS.h
+  include/StackMacros.h
+  include/atomic.h
+  include/croutine.h
+  include/deprecated_definitions.h
+  include/event_groups.h
+  include/list.h
+  include/message_buffer.h
+  include/mpu_prototypes.h
+  include/mpu_syscall_numbers.h
+  include/mpu_wrappers.h
+  include/newlib-freertos.h
+  include/picolibc-freertos.h
+  include/portable.h
+  include/projdefs.h
+  include/queue.h
+  include/semphr.h
+  include/stack_macros.h
+  include/stdint.readme
+  include/stream_buffer.h
+  include/task.h
+  include/timers.h
+  list.c
+  portable/GCC/ARM_CM7/r0p1/port.c
+  portable/GCC/ARM_CM7/r0p1/portmacro.h
+  portable/MemMang/heap_4.c
+  queue.c
+  stream_buffer.c
+  tasks.c
+  timers.c
+fetched by scripts/fetch_freertos.sh; do not edit these files, re-run the script instead.
